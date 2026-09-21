@@ -75,14 +75,10 @@ DeviceFileEvents
 ---
 
 ## Created By:
-- **Author Name**: Josh Madakor
-- **Author Contact**: https://www.linkedin.com/in/joshmadakor/
-- **Date**: August 31, 2024
+- **Author Name**: Bermick Goman
+- **Author Contact**: (https://www.linkedin.com/in/bermickg/)
+  
 
-## Validated By:
-- **Reviewer Name**: 
-- **Reviewer Contact**: 
-- **Validation Date**: 
 
 ---
 
@@ -92,6 +88,6 @@ DeviceFileEvents
 ---
 
 ## Revision History:
-| **Version** | **Changes**                   | **Date**         | **Modified By**   |
+| **Version** | **Changes**                   | | **Modified By**   |
 |-------------|-------------------------------|------------------|-------------------|
-| 1.0         | Initial draft                  | `September  6, 2024`  | `Josh Madakor`   
+| 1.0         | Initial draft                   | `Bermick Goman`   
